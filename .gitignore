@@ -1,0 +1,17 @@
+#--------macOS--------
+.DS_Store
+
+#--------virtual environments--------
+.venv/
+
+#--------Python--------
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+#--------environment files--------
+.env
+
+#--------dataset & model--------
+*.csv
+*.pkl
